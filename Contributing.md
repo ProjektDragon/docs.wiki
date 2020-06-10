@@ -2,7 +2,7 @@
 ## Becoming a GitHub project member
 As of this time, there are no strict requirements. However, if you have a preexisting codebase we can work with you to integrate your software as needed into the Projekt Dragon pipeline.
 
-This will allow read/write access to docs update the documentation.
+This will allow read/write access so that the documentation can be updated.
 
 ## Creating a new project
 ProjektDragon maintains `dragonlabs`, which is the hub for all things developer automation. We use `dragonlabs` to create a GitHub Repository, configure notifications to Discord, control any DNS entries, setting up an CI/CD pipeline via Terraform Cloud with some custom tooling.
