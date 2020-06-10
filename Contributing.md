@@ -1,4 +1,4 @@
-# Contributing
+# Overview
 ## Becoming a GitHub project member
 As of this time, there are no strict requirements. However, if you have a preexisting codebase we can work with you to integrate your software as needed into the Projekt Dragon pipeline.
 
